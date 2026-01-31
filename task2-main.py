@@ -6,7 +6,7 @@ from typing import List
 from urllib.parse import urlunparse, urlparse
 
 ASSETS_RESULTS_PATH = Path("./assets/results/")
-OUTPUT_FILE = "./output/task2/hw1.csv"
+OUTPUT_FILE = "./output/task2/evaluation.csv"
 
 def normalize_url(url: str) -> str:
     # Remove scheme (http/https)

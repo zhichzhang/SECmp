@@ -101,7 +101,7 @@ Query → Top-10 ranked URLs
 ```
 output/
 └── task2/
-    └── hw1.csv
+    └── evaluation.csv
 ```
 
 The CSV includes:
